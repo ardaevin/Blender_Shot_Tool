@@ -1,0 +1,21 @@
+schema_version = "1.0.0"
+
+id = "blender_shot_tool"
+version = "0.3.2"
+name = "Shot Tool"
+tagline = "Create and version shot files from a scene shot list"
+maintainer = "Arda <ardaevin@gmail.com>"
+type = "add-on"
+
+tags = ["Pipeline", "Render"]
+
+blender_version_min = "5.1.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+# This add-on reads shots.csv and writes shot .blend files + render output,
+# strictly inside the scene's pipeline folder and the existing shot folders.
+[permissions]
+files = "Read the shot list and write shot .blend files and render output"
